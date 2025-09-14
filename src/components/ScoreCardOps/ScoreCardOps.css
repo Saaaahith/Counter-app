@@ -1,0 +1,21 @@
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px 0;
+}
+.button-orange {
+  background-color: orange;
+  color: black;
+  height: 40px;
+  width: 100px;
+  cursor: pointer;
+  margin: 0 10px;
+  border-radius: 20px;
+  border: none;
+  font-size: 20px;
+}
+.button-orange:hover {
+  color: orange;
+  background-color: rgb(0, 0, 0);
+}
